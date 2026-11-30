@@ -1,6 +1,6 @@
 import {makeStyles} from '@material-ui/core/styles';
 
-export default drawerWidth => makeStyles(theme => ({
+const getStyles = drawerWidth => makeStyles(theme => ({
     root: {
         display: 'flex',
         height: '100%'
@@ -140,3 +140,5 @@ export default drawerWidth => makeStyles(theme => ({
         paddingBottom: '24px'
     }
 }))();
+
+export default getStyles;

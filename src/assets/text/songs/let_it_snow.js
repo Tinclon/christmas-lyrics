@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Oh the weather outside is frightful
 But the fire is so delightful
 And since we've no place to go
@@ -18,4 +18,6 @@ The fire is slowly dying
 And, my dear, we're still goodbying
 But as long as you love me so
 Let It Snow! Let It Snow! Let It Snow!
-`
+`;
+
+export default lyrics;

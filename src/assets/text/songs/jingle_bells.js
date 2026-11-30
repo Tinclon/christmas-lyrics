@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Dashing through the snow
 On a one horse open sleigh
 O'er the fields we go,
@@ -52,4 +52,6 @@ Jingle Bells, Jingle Bells,
 Jingle all the way!
 Oh, What fun it is to ride
 In a one horse open sleigh.
-`
+`;
+
+export default lyrics;

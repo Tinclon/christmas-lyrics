@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 We three kings of Orient are
 Bearing gifts we traverse afar
 Field and fountain, moor and mountain
@@ -48,4 +48,6 @@ O Star of wonder, star of night
 Star with royal beauty bright
 Westward leading, still proceeding
 Guide us to Thy perfect light
-`
+`;
+
+export default lyrics;

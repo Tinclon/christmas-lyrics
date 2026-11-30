@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Hark how the bells, 
 sweet silver bells, 
 all seem to say, 
@@ -37,4 +37,6 @@ on without end,
 their joyful tone 
 to every home.
 Ding dong ding... dong!
-`
+`;
+
+export default lyrics;

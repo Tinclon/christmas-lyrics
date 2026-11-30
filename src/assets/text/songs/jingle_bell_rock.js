@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Jingle bell, jingle bell, jingle bell rock
 Jingle bells swing and jingle bells ring
 Snowing and blowing up bushels of fun
@@ -21,4 +21,6 @@ Mix and a-mingle in the jingling feet
 That's the jingle bell,
 That's the jingle bell,
 That's the jingle bell rock
-`
+`;
+
+export default lyrics;

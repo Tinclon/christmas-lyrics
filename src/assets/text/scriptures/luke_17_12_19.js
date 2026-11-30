@@ -1,4 +1,4 @@
-export default () => `
+const scripture = () => `
 12 And as he entered into a certain village, there met him ten men that were lepers, which stood afar off:
 
 13 And they lifted up their voices, and said, Jesus, Master, have mercy on us.
@@ -14,4 +14,6 @@ export default () => `
 18 There are not found that returned to give glory to God, save this stranger.
 
 19 And he said unto him, Arise, go thy way: thy faith hath made thee whole.
-`
+`;
+
+export default scripture;

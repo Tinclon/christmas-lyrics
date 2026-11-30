@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 1. This is the season beloved of the year.
 Sing a rhyme; Christmastime soon will be here.
 Tell the true story of Jesus' birth,
@@ -23,4 +23,6 @@ Frankincense, gold, and myrrh brought from afar.
 Joseph, who guided the donkey with care.
 See the dear baby of Bethlehem,
 Little Lord Jesus, the Savior of men.
-`
+`;
+
+export default lyrics;

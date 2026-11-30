@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Rockin' around the Christmas tree
 At the Christmas party hop
 Mistletoe hung where you can see
@@ -26,4 +26,6 @@ Rockin' around the Christmas tree
 Have a happy holiday
 Everyone dancin' merrily
 In the new old-fashioned way
-`
+`;
+
+export default lyrics;

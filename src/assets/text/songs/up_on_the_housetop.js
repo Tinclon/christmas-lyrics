@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Up on the housetop
 Reindeer pause,
 Out jumps good old Santa Claus
@@ -47,4 +47,6 @@ Up on the housetop
 Click, click, click
 Down through the chimney
 With good Saint Nick
-`
+`;
+
+export default lyrics;

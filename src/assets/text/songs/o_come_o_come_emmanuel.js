@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 O come, O come, Emmanuel
 And ransom captive Israel
 That mourns in lonely exile here
@@ -34,4 +34,6 @@ In ancient times did’st give the Law
 In cloud, and majesty and awe
 Rejoice, rejoice, Emmanuel
 Shall come to thee, O Israel
-`
+`;
+
+export default lyrics;

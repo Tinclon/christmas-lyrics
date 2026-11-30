@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 O Christmas Tree! O Christmas Tree!
 Thy leaves are so unchanging;
 O Christmas Tree! O Christmas Tree!
@@ -34,4 +34,6 @@ Thou bidst us true and faithful be,
 And trust in God unchangingly.
 O Christmas Tree! O Christmas Tree!
 How richly God has decked thee!
-`
+`;
+
+export default lyrics;

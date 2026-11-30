@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 It's a marshmallow world in the winter
 When the snow comes to cover the ground
 It's the time for play, it's a whipped cream day
@@ -28,4 +28,6 @@ Those are marshmallow clouds being friendly
 In the arms of the evergreen trees
 And the sun is red like a pumpkin head
 It's shining so your nose won't freeze.
-`
+`;
+
+export default lyrics;

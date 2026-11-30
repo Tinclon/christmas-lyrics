@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 1. It came upon the midnight clear,
 That glorious song of old,
 From angels bending near the earth
@@ -25,4 +25,6 @@ When the new heav’n and earth shall own
 The Prince of Peace their King,
 And the whole world send back the song
 Which now the angels sing.
-`
+`;
+
+export default lyrics;

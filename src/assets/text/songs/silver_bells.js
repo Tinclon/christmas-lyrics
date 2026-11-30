@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 City sidewalks, busy sidewalks
 Dressed in holiday style
 In the air there's a feeling of Christmas
@@ -22,4 +22,6 @@ Silver Bells, Silver Bells
 It's Christmas time in the city
 Ring-a-ling, hear them sing
 Soon it will be Christmas Day
-`
+`;
+
+export default lyrics;

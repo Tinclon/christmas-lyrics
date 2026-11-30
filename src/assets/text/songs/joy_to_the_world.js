@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 1. Joy to the world, the Lord is come;
 Let earth receive her King!
 Let ev’ry heart prepare him room,
@@ -26,4 +26,6 @@ Like stars that glitter in the sky,
 And ever worship God,
 And ever worship God,
 And ever, and ever worship God.
-`
+`;
+
+export default lyrics;

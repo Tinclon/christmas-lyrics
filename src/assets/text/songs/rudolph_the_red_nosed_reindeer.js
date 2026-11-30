@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 You know Dasher and Dancer
 And Prancer and Vixen
 Comet and Cupid
@@ -23,4 +23,6 @@ Then all the reindeer loved him
 And they shouted out with glee
 "Rudolph the red-nosed reindeer
 You'll go down in history!"
-`
+`;
+
+export default lyrics;

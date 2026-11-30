@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Santa baby, just slip a sable under the tree for me; 
 Been an awful good girl, Santa baby 
 and hurry down the chimney tonight
@@ -35,4 +35,6 @@ so hurry down the chimney tonight
 
 Hurry down the chimney tonight
 Hurry tonight
-`
+`;
+
+export default lyrics;

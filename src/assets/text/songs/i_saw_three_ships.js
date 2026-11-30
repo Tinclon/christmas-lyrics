@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 I saw three ships come sailing in
 On Christmas Day, on Christmas Day;
 I saw three ships come sailing in
@@ -43,4 +43,6 @@ Then let us all rejoice again,
 On Christmas Day, on Christmas Day;
 Then let us all rejoice again,
 On Christmas Day in the morning.
-`
+`;
+
+export default lyrics;

@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Early on one Christmas Day, a joey kangaroo 
 Was far from home and lost in a great big zoo 
 "Mummy, where's my mummy? They've taken her away" 
@@ -61,4 +61,6 @@ Six white boomers, snow white boomers
 Racing Santa Claus through the blazing sun 
 Six white boomers, snow white boomers 
 On his Australian run.
-`
+`;
+
+export default lyrics;

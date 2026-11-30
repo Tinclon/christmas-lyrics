@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Mary, did you know that your baby boy would one day walk on water?
 Mary, did you know that your baby boy would save our sons and daughters?
 Did you know that your baby boy has come to make you new?
@@ -20,4 +20,6 @@ Did you know that your baby boy is heaven's perfect Lamb?
 That sleeping child you're holding is the great I am.
 
 Mary, did you know? 
-`
+`;
+
+export default lyrics;

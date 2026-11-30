@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Deck the halls with boughs of holly,
 Fa la la la la, la la la la!
 
@@ -27,4 +27,6 @@ Sing we joyous all together!
 Fa la la, la la la, la la la!
 Heedless of the wind and weather,
 Fa la la la la, la la la la!
-`
+`;
+
+export default lyrics;

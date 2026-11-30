@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 1. The first Noel the angel did say
 Was to certain poor shepherds in fields as they lay,
 In fields where they lay keeping their sheep
@@ -14,4 +14,6 @@ And so it continued both day and night.
 
 Noel, Noel, Noel, Noel!
 Born is the King of Israel!
-`
+`;
+
+export default lyrics;

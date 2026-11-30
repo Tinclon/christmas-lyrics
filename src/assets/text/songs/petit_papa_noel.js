@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 C'est la belle nuit de Noël 
 La neige étend son manteau blanc 
 Et les yeux levés vers le ciel 
@@ -24,4 +24,6 @@ Petit papa Noël,
 Quand tu descendras du ciel, 
 Avec des jouets par milliers, 
 N'oublie pas mon petit soulier.
-`
+`;
+
+export default lyrics;

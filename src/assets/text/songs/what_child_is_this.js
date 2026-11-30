@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 1. What Child is this who, laid to rest
 On Mary's lap is sleeping?
 Whom Angels greet with anthems sweet,
@@ -28,4 +28,6 @@ Raise, raise a song on high,
 The virgin sings her lullaby.
 Joy, joy for Christ is born,
 The Babe, the Son of Mary.
-`
+`;
+
+export default lyrics;

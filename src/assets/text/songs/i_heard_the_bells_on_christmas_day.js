@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 1. I heard the bells on Christmas day
 Their old familiar carols play,
 And wild and sweet the words repeat
@@ -23,4 +23,6 @@ With peace on earth, good will to men.”
 The world revolved from night to day,
 A voice, a chime, a chant sublime,
 Of peace on earth, good will to men!
-`
+`;
+
+export default lyrics;

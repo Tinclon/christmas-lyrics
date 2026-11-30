@@ -18,7 +18,7 @@ const drawerWidth = 370;
 // const linkPrefix = _iOSDevice || _androidDevice ? "gospellibrary://content/scriptures/" : "https://www.churchofjesuschrist.org/study/scriptures/";
 // const handleNavigate = scripture => () => window.open(linkPrefix + scripture.link, "_blank");
 
-export default () => {
+const DataProvider = () => {
     // Configure styles and theme
     const classes = styles(drawerWidth);
     const theme = createMuiTheme({palette: {type: "dark"}});
@@ -80,4 +80,6 @@ export default () => {
     return (
         <ChristmasLyrics {...props} />
     );
-}
+};
+
+export default DataProvider;

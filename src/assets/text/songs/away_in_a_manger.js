@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 1. Away in a manger, no crib for his bed,
 The little Lord Jesus laid down his sweet head;
 The stars in the heavens looked down where he lay,
@@ -13,4 +13,6 @@ And stay by my cradle till morning is nigh.
 Close by me forever, and love me, I pray.
 Bless all the dear children in thy tender care,
 And fit us for heaven to live with thee there.
-`
+`;
+
+export default lyrics;

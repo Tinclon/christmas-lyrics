@@ -1,6 +1,6 @@
 import * as scriptures from '../assets/scriptures'
 
-export default () => ([
+const getScriptures = () => ([
     { date:  1, ref: "Luke 1:26-33"    , link: "nt/luke/1.26-33" , scripture: scriptures.s01()},
     { date:  2, ref: "Matthew 1:18-21" , link: "nt/matt/1.18-21" , scripture: scriptures.s02()},
     { date:  3, ref: "Luke 2:3-6"      , link: "nt/luke/2.3-6"   , scripture: scriptures.s03()},
@@ -26,3 +26,5 @@ export default () => ([
     { date: 23, ref: "John 13:34"      , link: "nt/john/13.34"   , scripture: scriptures.s23()},
     { date: 24, ref: "Isaiah 9:6"      , link: "ot/isa/9.6"      , scripture: scriptures.s24()}
 ]);
+
+export default getScriptures;

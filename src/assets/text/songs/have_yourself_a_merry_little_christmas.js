@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Have yourself a merry little Christmas
 Let your heart be light
 From now on our troubles will be out of sight
@@ -16,4 +16,6 @@ Through the years we all will be together
 If the Fates allow
 Hang a shining star upon the highest bough
 And have yourself a merry little Christmas now
-`
+`;
+
+export default lyrics;

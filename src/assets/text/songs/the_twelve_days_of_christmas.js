@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 On the first day of Christmas
 my true love sent to me:
 A Partridge in a Pear Tree
@@ -112,4 +112,6 @@ my true love sent to me:
 3 French Hens
 2 Turtle Doves
 and a Partridge in a Pear Tree
-`
+`;
+
+export default lyrics;

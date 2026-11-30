@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Il est né le divin enfant, 
 Jouez hautbois, résonnez musettes ! 
 Il est né le divin enfant, 
@@ -63,4 +63,6 @@ Il est né le divin enfant,
 Jouez hautbois, résonnez musettes ! 
 Il est né le divin enfant, 
 Chantons tous son avènement !
-`
+`;
+
+export default lyrics;

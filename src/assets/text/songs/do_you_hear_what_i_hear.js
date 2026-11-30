@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Said the night wind to the little lamb,
 do you see what I see
 Way up in the sky, little lamb,
@@ -30,4 +30,6 @@ listen to what I say
 The Child, the Child, sleeping in the night
 He will bring us goodness and light
 He will bring us goodness and light
-`
+`;
+
+export default lyrics;

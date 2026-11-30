@@ -1,5 +1,5 @@
 
-export default () => `
+const lyrics = () => `
 1. Guard him, Joseph, as he slumbers,
 there behind the stable doors,
 Let no errant sound distress him,
@@ -33,4 +33,6 @@ God's own well beloved Son
 ---
 
 God's own well beloved Son.
-`
+`;
+
+export default lyrics;
