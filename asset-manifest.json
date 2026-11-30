@@ -1,19 +1,10 @@
 {
   "files": {
-    "main.js": "/christmas-lyrics/static/js/main.e00e5699.chunk.js",
-    "main.js.map": "/christmas-lyrics/static/js/main.e00e5699.chunk.js.map",
-    "runtime-main.js": "/christmas-lyrics/static/js/runtime-main.52603e7e.js",
-    "runtime-main.js.map": "/christmas-lyrics/static/js/runtime-main.52603e7e.js.map",
-    "static/js/2.e5ef9a95.chunk.js": "/christmas-lyrics/static/js/2.e5ef9a95.chunk.js",
-    "static/js/2.e5ef9a95.chunk.js.map": "/christmas-lyrics/static/js/2.e5ef9a95.chunk.js.map",
+    "main.js": "/christmas-lyrics/static/js/main.b87812a9.js",
     "index.html": "/christmas-lyrics/index.html",
-    "precache-manifest.1fe5663804694238493e430529c3d8e7.js": "/christmas-lyrics/precache-manifest.1fe5663804694238493e430529c3d8e7.js",
-    "service-worker.js": "/christmas-lyrics/service-worker.js",
-    "static/js/2.e5ef9a95.chunk.js.LICENSE.txt": "/christmas-lyrics/static/js/2.e5ef9a95.chunk.js.LICENSE.txt"
+    "main.b87812a9.js.map": "/christmas-lyrics/static/js/main.b87812a9.js.map"
   },
   "entrypoints": [
-    "static/js/runtime-main.52603e7e.js",
-    "static/js/2.e5ef9a95.chunk.js",
-    "static/js/main.e00e5699.chunk.js"
+    "static/js/main.b87812a9.js"
   ]
 }
