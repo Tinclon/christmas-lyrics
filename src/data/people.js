@@ -15,12 +15,16 @@ export default () => ({
         { name: "🟡 Clinton"    },
         { name: "😼 Katrina"    },
         { name: "🔵 Talitha"    },
-        { name: "🫥 Lukas"      },
         { name: "🐎 Annaliess"  },
-        { name: "🩵 Savannah"   },
+        { name: "🩵 Savannah"   }
+    ],
+    Nielsen_f: [
+        { name: "😼 Katrina"    },
         { name: "🦒 Ellen"      },
         { name: "🐯 Chantille"  },
         { name: "🌹 Rose"       },
+        { name: "🦝 Leo"        },
+        { name: "🦁 Davina"     }
     ],
     Baker_jc: [
         { name: "Jeremy"   },

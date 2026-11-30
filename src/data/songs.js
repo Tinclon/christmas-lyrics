@@ -1,6 +1,7 @@
 import * as lyrics from '../assets/lyrics'
 
 export default () => ([
+    { title: "Santa's Christmas Prayer",                lyrics: lyrics.santas_christmas_prayer()                , watermark: "🎅" },
     { title: "A Holly Jolly Christmas",                lyrics: lyrics.a_holly_jolly_christmas()                },
     { title: "Angels We Have Heard On High",           lyrics: lyrics.angels_we_have_heard_on_high()           },
     { title: "Away in a Manger",                       lyrics: lyrics.away_in_a_manger()                       },

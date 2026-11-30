@@ -51,8 +51,11 @@ export default props => {
                     </Typography>
                     <TreeView
                         className={classes.familyTree}
-                        expanded={["Nielsen_pm", "Fraser_j"]}
+                        // expanded={["Nielsen_pm", "Fraser_j"]}
                     >
+                        <StyledTreeItem nodeId="Nielsen_ck" label="Nielsen (CK)" onClick={handleSetFamily("Nielsen_ck")} />
+                        <StyledTreeItem nodeId="Nielsen_f" label="Nielsen (F)" onClick={handleSetFamily("Nielsen_f")} />
+                        {/*
                         <StyledTreeItem nodeId="Nielsen_pm" label="Nielsen" onClick={handleSetFamily("Nielsen_pm")} >
                             <StyledTreeItem nodeId="Creighton_sl" label="Creighton" onClick={handleSetFamily("Creighton_sl")} />
                             <StyledTreeItem nodeId="Nielsen_ck" label="Nielsen" onClick={handleSetFamily("Nielsen_ck")} />
@@ -63,6 +66,7 @@ export default props => {
                         <StyledTreeItem nodeId="Fraser_j" label="Fraser" onClick={handleSetFamily("Fraser_j")} >
                             <StyledTreeItem nodeId="Williams_rj" label="Williams" onClick={handleSetFamily("Williams_rj")} />
                         </StyledTreeItem>
+                        */}
                     </TreeView>
                 </Container>
 

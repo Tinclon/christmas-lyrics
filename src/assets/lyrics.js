@@ -1,3 +1,4 @@
+export {default as santas_christmas_prayer}                from './text/songs/santas_christmas_prayer'
 export {default as a_holly_jolly_christmas}                from './text/songs/a_holly_jolly_christmas'
 export {default as angels_we_have_heard_on_high}           from './text/songs/angels_we_have_heard_on_high'
 export {default as away_in_a_manger}                       from './text/songs/away_in_a_manger'

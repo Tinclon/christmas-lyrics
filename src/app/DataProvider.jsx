@@ -23,12 +23,16 @@ export default () => {
     const classes = styles(drawerWidth);
     const theme = createMuiTheme({palette: {type: "dark"}});
 
-    const showFamilyPicker = false;
+    const showFamilyPicker = true;
+    const availableFamilies = ["Nielsen_ck", "Nielsen_f"];
 
     let props = {classes, theme};
 
     // Create hooks
-    const [family, setFamily] = React.useState(showFamilyPicker ? localStorage.getItem("family") : "Nielsen_ck");
+    const [family, setFamily] = React.useState(() => {
+        const stored = localStorage.getItem("family");
+        return availableFamilies.includes(stored) ? stored : "";
+    });
 
     if (!family) {
         // Set up handlers
