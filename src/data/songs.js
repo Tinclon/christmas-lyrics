@@ -1,6 +1,6 @@
 import * as lyrics from '../assets/lyrics'
 
-export default () => ([
+const getSongs = () => ([
     { title: "Santa's Christmas Prayer",                lyrics: lyrics.santas_christmas_prayer()                , watermark: "🎅" },
     { title: "A Holly Jolly Christmas",                lyrics: lyrics.a_holly_jolly_christmas()                },
     { title: "Angels We Have Heard On High",           lyrics: lyrics.angels_we_have_heard_on_high()           },
@@ -69,3 +69,5 @@ export default () => ([
     { title: "White Christmas",                        lyrics: lyrics.white_christmas()                        , watermark: "❄️" },
     { title: "With Wondering Awe",                     lyrics: lyrics.with_wondering_awe()                     }
 ]);
+
+export default getSongs;

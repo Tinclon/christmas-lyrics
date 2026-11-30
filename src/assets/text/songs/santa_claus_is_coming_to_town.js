@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 You better watch out
 You better not cry
 Better not pout
@@ -21,4 +21,6 @@ Better not pout
 I'm telling you why
 Santa Claus is coming to town
 Santa Claus is coming to town
-`
+`;
+
+export default lyrics;

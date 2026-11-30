@@ -6,7 +6,7 @@ import Box from "@material-ui/core/Box";
 
 import Assignment from "./Assignment";
 
-export default props => {
+const Silhouette = props => {
     const {
         classes,
         year,
@@ -63,4 +63,6 @@ export default props => {
             }
         </div>
     );
-}
+};
+
+export default Silhouette;

@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 1. Once in royal David’s city
 Stood a lowly cattle shed,
 Where a mother laid her baby
@@ -19,4 +19,6 @@ For that child so dear and gentle
 Is our Lord in heav’n above,
 And he leads his children on
 To the place where he is gone.
-`
+`;
+
+export default lyrics;

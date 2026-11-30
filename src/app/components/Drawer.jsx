@@ -13,7 +13,7 @@ import ListItemText from "@material-ui/core/ListItemText";
 import ListItemSecondaryAction from "@material-ui/core/ListItemSecondaryAction";
 import Checkbox from "@material-ui/core/Checkbox";
 
-export default props => {
+const SideDrawer = props => {
     const {
         classes,
         date,
@@ -91,4 +91,6 @@ export default props => {
             </List>
         </Drawer>
     );
-}
+};
+
+export default SideDrawer;

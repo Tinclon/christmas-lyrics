@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 While shepherds kept their watching
 Over silent flocks by night,
 Behold throughout the heavens,
@@ -43,4 +43,6 @@ Go, Tell It On The Mountain,
 Over the hills and everywhere;
 Go, Tell It On The Mountain
 That Jesus Christ is born.
-`
+`;
+
+export default lyrics;

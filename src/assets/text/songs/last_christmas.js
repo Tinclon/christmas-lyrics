@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 [Chorus 2x]
 Last Christmas
 I gave you my heart
@@ -65,4 +65,6 @@ Special...
 Oh...
 
 Oh.... baby...
-`
+`;
+
+export default lyrics;

@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Come they told me
 Pa rum pum pum pum
 A new born King to see
@@ -44,4 +44,6 @@ rum pum pum pum
 Then He smiled at me
 Pa rum pum pum pum
 Me and my drum
-`
+`;
+
+export default lyrics;

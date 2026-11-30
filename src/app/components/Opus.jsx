@@ -4,7 +4,7 @@ import clsx from "clsx";
 import Typography from '@material-ui/core/Typography';
 import Paper from "@material-ui/core/Paper";
 
-export default props => {
+const Opus = props => {
     const {
         classes,
         opus
@@ -37,4 +37,6 @@ export default props => {
             </Paper>
         </Fragment>
     );
-}
+};
+
+export default Opus;

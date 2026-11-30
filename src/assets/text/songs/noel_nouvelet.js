@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Noël nouvelet, Noël chantons ici.
 Dévotes gens, crions à Dieu merci!
 Chantons Noël pour le Roi nouvelet, Noël!
@@ -33,4 +33,6 @@ L’étable alors au Paradis semblait, Noël!
 L’étable alors au Paradis semblait!
 
 Noël nouvelet. Noël chantons ici!
-`
+`;
+
+export default lyrics;

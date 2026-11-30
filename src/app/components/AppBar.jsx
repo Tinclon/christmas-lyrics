@@ -7,7 +7,7 @@ import MenuIcon from '@material-ui/icons/Menu';
 import Toolbar from "@material-ui/core/Toolbar";
 import Typography from "@material-ui/core/Typography";
 
-export default props => {
+const ApplicationBar = props => {
     const {
         classes,
         title,
@@ -39,4 +39,6 @@ export default props => {
             </Toolbar>
         </AppBar>
     );
-}
+};
+
+export default ApplicationBar;

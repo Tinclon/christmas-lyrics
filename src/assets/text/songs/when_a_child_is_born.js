@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Mmm-mmm-mmm-mmm, mmm-mmm-mmm-mmm-mmm
 Mmm-mmm-mmm-mmm, mmm-mmm-mmm-mmm-mmm
 Mmm-mmm-mmm-mmm-mmm, mmm-mmm-mmm-mmm-mmm
@@ -32,4 +32,6 @@ It's all a dream and illusion now
 It must come true, sometimes soon somehow
 All across the land dawns a brand new morn
 This comes to pass when a child is born
-`
+`;
+
+export default lyrics;

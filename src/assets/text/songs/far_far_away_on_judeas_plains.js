@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 1. Far, far away on Judea’s plains,
 Shepherds of old heard the joyous strains:
 Glory to God,
@@ -30,4 +30,6 @@ Glory to God,
 Glory to God in the highest;
 Peace on earth, goodwill to men;
 Peace on earth, goodwill to men!
-`
+`;
+
+export default lyrics;

@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 1. O little town of Bethlehem,
 How still we see thee lie.
 Above thy deep and dreamless sleep
@@ -25,4 +25,6 @@ No ear may hear his coming;
 But in this world of sin,
 Where meek souls will receive him, still
 The dear Christ enters in.
-`
+`;
+
+export default lyrics;

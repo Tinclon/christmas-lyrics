@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 1. Hark! the herald angels sing
 Glory to the newborn King!
 Peace on earth and mercy mild,
@@ -20,4 +20,6 @@ Born to raise the sons of earth,
 Born to give them second birth.
 Hark! the herald angels sing
 Glory to the newborn King!
-`
+`;
+
+export default lyrics;

@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Good King Wenceslas looked out
 On the feast of Stephen
 When the snow lay round about
@@ -43,4 +43,6 @@ Therefore, Christian men, be sure
 Wealth or rank possessing
 Ye who now will bless the poor
 Shall yourselves find blessing
-`
+`;
+
+export default lyrics;

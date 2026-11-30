@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Have a holly, jolly Christmas;
 It's the best time of the year
 I don't know if there'll be snow
@@ -18,4 +18,6 @@ and in case you didn't hear
 Oh by golly
 have a holly
 jolly Christmas this year
-`
+`;
+
+export default lyrics;

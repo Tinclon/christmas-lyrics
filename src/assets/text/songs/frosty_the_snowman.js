@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Frosty the snowman
 Was a jolly happy soul
 With a corncob pipe
@@ -51,4 +51,6 @@ Look at Frosty go
 Thumpity, thump, thump
 Thumpity, thump, thump
 Over the hills of snow
-`
+`;
+
+export default lyrics;

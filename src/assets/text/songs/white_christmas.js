@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 I'm dreaming of a White Christmas
 Just like the ones I used to know
 Where the treetops glisten
@@ -9,4 +9,6 @@ I'm dreaming of a white Christmas
 With every Christmas card I write
 May your days be merry and bright
 And may all your Christmases be white.
-`
+`;
+
+export default lyrics;

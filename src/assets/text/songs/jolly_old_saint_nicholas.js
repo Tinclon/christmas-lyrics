@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Jolly old Saint Nicholas,
 Lean your ear this way!
 Don't you tell a single soul
@@ -25,4 +25,6 @@ Now I think I'll leave to you
 What to give the rest
 Choose for me, dear Santa Claus;
 You will know the best.
-`
+`;
+
+export default lyrics;

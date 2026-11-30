@@ -3,7 +3,7 @@ import React from 'react';
 import Chip from "@material-ui/core/Chip";
 import Box from "@material-ui/core/Box";
 
-export default props => {
+const Assignment = props => {
     const {
         classes,
         people,
@@ -19,4 +19,6 @@ export default props => {
             <Chip className={classes.chip} label={people[(offset) % people.length].name} />
         </Box>
     );
-}
+};
+
+export default Assignment;

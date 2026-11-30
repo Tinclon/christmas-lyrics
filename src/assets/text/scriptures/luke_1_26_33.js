@@ -1,4 +1,4 @@
-export default () => `
+const scripture = () => `
 26 And in the sixth month the angel Gabriel was sent from God unto a city of Galilee, named Nazareth,
 
 27 To a virgin espoused to a man whose name was Joseph, of the house of David; and the virgin’s name was Mary.
@@ -14,4 +14,6 @@ export default () => `
 32 He shall be great, and shall be called the Son of the Highest: and the Lord God shall give unto him the throne of his father David:
 
 33 And he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end.
-`
+`;
+
+export default scripture;

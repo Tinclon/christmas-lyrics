@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 1. With wond’ring awe the wisemen saw
 The star in heaven springing,
 And with delight, in peaceful night,
@@ -22,4 +22,6 @@ On ev’ry land is throwing,
 And shall not cease till holy peace
 In all the earth is growing.
 Hosanna, hosanna, hosanna to his name!
-`
+`;
+
+export default lyrics;

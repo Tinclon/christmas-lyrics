@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 1. Stars were gleaming, shepherds dreaming;
 And the night was dark and chill.
 Angels’ story rang with glory;
@@ -14,4 +14,6 @@ Through the desert dark and far.
 Lovely showing, shining, growing,
 Onward going, gleaming, glowing,
 Leading still, our Christmas star!
-`
+`;
+
+export default lyrics;

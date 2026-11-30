@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 On Christmas Eve the other night
 I saw the most amazing sight,
 for there beneath the Christmas tree
@@ -40,4 +40,6 @@ may they give You all the glory,
 for You're the One True Christmas Story."
 
 — Alda Monteschio
-`
+`;
+
+export default lyrics;

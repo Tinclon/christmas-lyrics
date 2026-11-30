@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 O holy night the stars are brightly shining
 It is the night of our dear Saviour’s birth
 Long lay the world in sin and error pining
@@ -40,4 +40,6 @@ His power and glory
 Evermore proclaim,
 His power and glory
 Evermore proclaim
-`
+`;
+
+export default lyrics;

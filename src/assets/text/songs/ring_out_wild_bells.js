@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 1. Ring out, wild bells, to the wild sky,
 The flying cloud, the frosty light.
 The year is dying in the night;
@@ -19,4 +19,6 @@ Ring out the darkness of the land;
 Ring in the Christ that is to be.
 Ring out the darkness of the land;
 Ring in the Christ that is to be.
-`
+`;
+
+export default lyrics;

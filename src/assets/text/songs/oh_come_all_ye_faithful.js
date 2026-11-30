@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 1. Oh, come, all ye faithful,
 Joyful and triumphant!
 Oh, come ye, oh come ye to Bethlehem.
@@ -28,4 +28,6 @@ Oh, come, let us adore him;
 Oh, come, let us adore him;
 Oh, come, let us adore him,
 Christ, the Lord.
-`
+`;
+
+export default lyrics;

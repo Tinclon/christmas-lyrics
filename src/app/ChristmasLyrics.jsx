@@ -9,7 +9,7 @@ import Drawer from "./components/Drawer";
 import Opus from "./components/Opus";
 import Silhouette from "./components/Silhouette";
 
-export default props => {
+const ChristmasLyrics = props => {
     const {
         classes,
         theme,
@@ -106,4 +106,6 @@ export default props => {
             </div>
         </ThemeProvider>
     );
-}
+};
+
+export default ChristmasLyrics;

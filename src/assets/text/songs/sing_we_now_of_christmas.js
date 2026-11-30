@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Sing we now of Christmas
 Sing we all Noel
 Of the Lord and Savior
@@ -45,4 +45,6 @@ For Christ the King is born
 
 Sing we now of Christmas
 Sing we all Noel 
-`
+`;
+
+export default lyrics;

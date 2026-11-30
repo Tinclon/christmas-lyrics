@@ -9,7 +9,7 @@ import TreeItem from '@material-ui/lab/TreeItem';
 import Container from "@material-ui/core/Container";
 import Typography from "@material-ui/core/Typography";
 
-export default props => {
+const Family = props => {
     const {
         classes,
         theme,
@@ -73,4 +73,6 @@ export default props => {
             </div>
         </ThemeProvider>
     );
-}
+};
+
+export default Family;

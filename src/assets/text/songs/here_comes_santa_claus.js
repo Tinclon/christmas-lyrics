@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Here comes Santa Claus, here comes Santa Claus, 
 Right down Santa Claus lane
 Vixen and Blitzen and all his reindeer
@@ -34,4 +34,6 @@ Peace on earth will come to all
 If we just follow the light
 So lets give thanks to the lord above
 That Santa Claus comes tonight!
-`
+`;
+
+export default lyrics;

@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 I want a hippopotamus for Christmas
 Only a hippopotamus will do
 Don't want a doll
@@ -46,4 +46,6 @@ No crocodiles
 Or rhinoceroses-es
 I only like hippopotamuses-es
 And hippopotamuses like me too
-`
+`;
+
+export default lyrics;

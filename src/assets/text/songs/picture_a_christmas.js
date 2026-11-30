@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Picture a stable in Judea.
 Picture a sacred, silent night.
 And can you hear
@@ -22,4 +22,6 @@ Think of his life and words so dear.
 Sing praise to him;
 Remember him,
 As you picture Christmas this year.
-`
+`;
+
+export default lyrics;

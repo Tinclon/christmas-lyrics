@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Feliz navidad
 Feliz navidad
 Feliz navidad, prospero año y felicidad
@@ -23,4 +23,6 @@ A-ha!
 Feliz navidad
 Feliz navidad
 Feliz navidad, prospero año y felicidad
-`
+`;
+
+export default lyrics;

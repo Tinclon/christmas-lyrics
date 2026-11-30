@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 I broke my bat on Johnny's head;
 Somebody snitched on me.
 I hid a frog in sister's bed;
@@ -39,4 +39,6 @@ Somebody snitched on me.
 So you better be good whatever you do
 'Cause if you're bad, I'm warning you,
 You'll get nuttin' for Christmas.
-`
+`;
+
+export default lyrics;

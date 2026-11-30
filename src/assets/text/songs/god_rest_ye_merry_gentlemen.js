@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 God rest ye merry, gentlemen
 Let nothing you dismay
 Remember, Christ, our Saviour
@@ -68,4 +68,6 @@ All other doth deface.
 O tidings of comfort and joy,
 Comfort and joy
 O tidings of comfort and joy
-`
+`;
+
+export default lyrics;

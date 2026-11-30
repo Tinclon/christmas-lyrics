@@ -1,4 +1,4 @@
-export default () => ({
+const getPeople = () => ({
     Nielsen_pm: [
         { name: "Peter"    },
         { name: "Melanie"  }
@@ -52,3 +52,5 @@ export default () => ({
         { name: "Jodi"     }
     ]
 });
+
+export default getPeople;

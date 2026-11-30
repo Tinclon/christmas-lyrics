@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 1. Angels we have heard on high
 Sweetly singing o’er the plains,
 And the mountains in reply
@@ -19,4 +19,6 @@ Come, adore on bended knee
 Christ the Lord, the newborn King.
 Gloria in excelsis Deo.
 Gloria in excelsis Deo.
-`
+`;
+
+export default lyrics;

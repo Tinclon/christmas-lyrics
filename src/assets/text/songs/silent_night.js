@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 1. Silent night! Holy night!
 All is calm, all is bright
 Round yon virgin mother and Child.
@@ -19,4 +19,6 @@ Radiant beams from thy holy face,
 With the dawn of redeeming grace,
 Jesus, Lord, at thy birth;
 Jesus, Lord, at thy birth.
-`
+`;
+
+export default lyrics;

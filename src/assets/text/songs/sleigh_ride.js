@@ -1,4 +1,4 @@
-export default () => `
+const lyrics = () => `
 Just hear those sleigh bells jingle-ing
 Ring ting tingle-ing too
 Come on, it's lovely weather
@@ -49,4 +49,6 @@ Outside the snow is falling
 And friends are calling "Yoo Hoo"
 Come on, it's lovely weather
 For a sleigh ride together with you
-`
+`;
+
+export default lyrics;
