@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.js": "/christmas-lyrics/static/js/main.b87812a9.js",
+    "main.js": "/christmas-lyrics/static/js/main.0bdbbf1d.js",
     "index.html": "/christmas-lyrics/index.html",
-    "main.b87812a9.js.map": "/christmas-lyrics/static/js/main.b87812a9.js.map"
+    "main.0bdbbf1d.js.map": "/christmas-lyrics/static/js/main.0bdbbf1d.js.map"
   },
   "entrypoints": [
-    "static/js/main.b87812a9.js"
+    "static/js/main.0bdbbf1d.js"
   ]
 }
