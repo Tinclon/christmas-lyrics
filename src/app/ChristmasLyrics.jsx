@@ -13,6 +13,7 @@ const ChristmasLyrics = props => {
     const {
         classes,
         theme,
+        family,
         getLocation,
         handleNewFamily,
         showFamilyPicker,
@@ -57,15 +58,15 @@ const ChristmasLyrics = props => {
     const toggleSungSong = song => e => {
         e.stopPropagation();
         song.sung = song.sung === "0" ? "1" : "0";
-        localStorage.setItem(song.title, song.sung);
-        localStorage.setItem("datestamp", (new Date()).toISOString().split("T")[0]);
+        localStorage.setItem(`${family}:${song.title}`, song.sung);
+        localStorage.setItem(`${family}:datestamp`, (new Date()).toISOString().split("T")[0]);
         setSongs([...songs]);
     };
     const toggleUsedScripture = scripture => e => {
         e.stopPropagation();
         scripture.used = scripture.used === "0" ? "1" : "0";
-        localStorage.setItem(`scripture_${scripture.date}`, scripture.used);
-        localStorage.setItem("datestamp", (new Date()).toISOString().split("T")[0]);
+        localStorage.setItem(`${family}:scripture_${scripture.date}`, scripture.used);
+        localStorage.setItem(`${family}:datestamp`, (new Date()).toISOString().split("T")[0]);
         setScriptures([...scriptures]);
     };
 

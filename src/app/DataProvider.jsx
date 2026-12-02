@@ -53,17 +53,20 @@ const DataProvider = () => {
 
     // Clear the local storage if it's too old
     const now = new Date();
-    const datestamp = localStorage.getItem("datestamp");
+    // State is namespaced per family; only this family's keys are cleared
+    const prefix = `${family}:`;
+    const datestamp = localStorage.getItem(`${prefix}datestamp`);
     if(!datestamp || new Date(now - 1000 * 60 * 60 * 24 * 250) > (new Date(datestamp))) {
-        localStorage.clear();
-        localStorage.setItem("family", family);
+        Object.keys(localStorage)
+            .filter(key => key.startsWith(prefix))
+            .forEach(key => localStorage.removeItem(key));
     }
 
     // Set the sung count
-    songs.forEach(song => song.sung = (localStorage.getItem(song.title) || "0"));
+    songs.forEach(song => song.sung = (localStorage.getItem(`${prefix}${song.title}`) || "0"));
 
     // Set the scripture used status
-    scriptures.forEach(scripture => scripture.used = (localStorage.getItem(`scripture_${scripture.date}`) || "0"));
+    scriptures.forEach(scripture => scripture.used = (localStorage.getItem(`${prefix}scripture_${scripture.date}`) || "0"));
 
     const getLocation = () => decodeURI(window.location.hash.split("#")[1]);
     const handleNewFamily = () => {
@@ -73,7 +76,7 @@ const DataProvider = () => {
 
     props = {
         ...props,
-        classes, theme, title, people, scriptures, songs,
+        classes, theme, title, people, scriptures, songs, family,
         getLocation, handleNewFamily, showFamilyPicker,
     };
 
